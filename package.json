@@ -1,6 +1,6 @@
 {
 	"name": "osmotic-plugin-sitemap",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "osmotic plugin that exports scraped URLs to an XML sitemap, streamed to disk and validated against the sitemap protocol",
 	"keywords": [
 		"osmotic-plugin",
@@ -36,7 +36,7 @@
 		"format:check": "prettier --check ."
 	},
 	"peerDependencies": {
-		"osmotic": "^3.0.0"
+		"osmotic": "^3.0.0 || ^4.0.0"
 	},
 	"devDependencies": {
 		"@types/node": "^24.19.2",
